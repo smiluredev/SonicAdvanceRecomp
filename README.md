@@ -6,6 +6,8 @@ This project translates the original GBA machine code into clean, platform-agnos
 
 ---
 
+[![Listed on PlayPorted](https://playported.com/badge.svg)](https://playported.com/ports/1881-sonic-advance/)
+
 ## Features
 
 * **100% Native Execution:** Zero CPU emulation. Direct compilation to x86_64 and ARM64 architectures.
